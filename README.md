@@ -63,3 +63,16 @@ Outputs saved to `outputs/`:
 - Hu et al., *GAIA-1: A Generative World Model for Autonomous Driving*, 2023
 - Bruce et al., *Genie: Generative Interactive Environments*, NeurIPS 2024
 - Wang et al., *DriveDreamer: Towards Real-world-driven World Models*, 2024
+
+## Interactive Demo
+
+An interactive demo of this model is available at:
+[reactive-driving-world-model](https://github.com/syHong23/reactive-driving-world-model)
+
+Run the demo locally:
+```bash
+git clone https://github.com/syHong23/reactive-driving-world-model
+cd reactive-driving-world-model/reactive_driving_demo/reactive_driving_demo
+pip install -r requirements.txt
+python app.py
+```
